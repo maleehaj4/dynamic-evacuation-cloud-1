@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+geopy
+python-dotenv
+requests
+osmnx==2.0.1
+networkx
+shapely
